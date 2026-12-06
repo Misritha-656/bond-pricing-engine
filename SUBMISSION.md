@@ -2,8 +2,8 @@
 
 **Candidate Name:** Velpuri Misritha  
 **Institution & Roll Identifier:** VIT-AP University | 23BCE9090  
-**GitHub Repository Link:** [Replace with your GitHub repository URL]  
-**Target Commit Hash:** [Replace with the exact Git commit SHA]
+**GitHub Repository Link:** https://github.com/Misritha-656/bond-pricing-engine
+**Target Commit Hash:** c0b8d0e6880a311975de8e93b3357333a75d751a
 
 ## 1. Problem Definition
 
