@@ -231,7 +231,7 @@ This single command performs three operations:
 ./mvnw clean verify
 ```
 
-## 9. Sample Input
+## 9. Input
 
 The application uses the following sample bond:
 
@@ -246,7 +246,7 @@ The application uses the following sample bond:
   Coupon Frequency       2
   Day Count Convention   ACT/365
 
-## 10. Sample Output
+## 10. Output
 
 ``` text
 ========== BOND PRICING ENGINE ==========
@@ -377,7 +377,7 @@ docker run --rm bond-pricing-engine
 This command runs the bond pricing engine inside a Docker container. The
 `--rm` option automatically removes the container after execution.
 
-### Expected Result
+### Result
 
 The application starts inside Docker and displays the bond pricing
 output in the terminal.
@@ -398,7 +398,7 @@ the Dockerfile before creating the final runtime image.
 -   Maven Wrapper provides a consistent Maven runtime version.
 -   Docker provides a consistent containerized execution environment.
 
-### Current Limitations
+### Limitations
 
 -   The 30/360 implementation uses simplified day adjustment rules and
     does not cover every market-specific variant.
