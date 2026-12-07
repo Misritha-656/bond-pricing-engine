@@ -120,7 +120,7 @@ bonds.
 
 The present value of a bond is calculated as:
 
-\[ P=`\sum`{=tex}\_{i=1}\^{n}`\frac{CF_i}{(1+y/m)^{t_i m}}`{=tex} \]
+\[ P=\sum{=tex}\_{i=1}\^{n}\frac{CF_i}{(1+y/m)^{t_i m}}{=tex} \]
 
 Where:
 
@@ -137,33 +137,33 @@ Java's Math.pow.
 
 ## 6. Project Structure
 
-``` text
-bond-pricing-engine/
-├── .mvn/
-│   └── wrapper/
-├── mvnw
-├── mvnw.cmd
-├── pom.xml
-├── Dockerfile
-├── README.md
-├── SUBMISSION.md
-└── src/
-    ├── main/
-    │   └── java/
-    │       └── com/bondengine/
-    │           ├── App.java
-    │           ├── model/
-    │           ├── market/
-    │           ├── conventions/
-    │           ├── daycount/
-    │           ├── cashflow/
-    │           ├── pricing/
-    │           ├── elasticity/
-    │           └── benchmark/
-    └── test/
-        └── java/
-            └── com/bondengine/
-```
+<h3>Project Structure</h3>
+
+bond-pricing-engine/<br>
+├── .mvn/<br>
+│&nbsp;&nbsp;&nbsp;└── wrapper/<br>
+├── mvnw<br>
+├── mvnw.cmd<br>
+├── pom.xml<br>
+├── Dockerfile<br>
+├── README.md<br>
+├── SUBMISSION.md<br>
+├── src/<br>
+│&nbsp;&nbsp; ├── main/<br>
+│&nbsp;&nbsp; │&nbsp;&nbsp; └── java/<br>
+│&nbsp;&nbsp; │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; └── com/bondengine/<br>
+│&nbsp;&nbsp; │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ├── App.java<br>
+│&nbsp;&nbsp; │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ├── model/<br>
+│&nbsp;&nbsp; │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ├── market/<br>
+│&nbsp;&nbsp; │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ├── conventions/<br>
+│&nbsp;&nbsp; │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ├── daycount/<br>
+│&nbsp;&nbsp; │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ├── cashflow/<br>
+│&nbsp;&nbsp; │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ├── pricing/<br>
+│&nbsp;&nbsp; │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ├── elasticity/<br>
+│&nbsp;&nbsp; │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; └── benchmark/<br>
+│&nbsp;&nbsp; └── test/<br>
+│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; └── java/<br>
+│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; └── com/bondengine/
 
 The tree shows the main package layout. Individual test class names are
 not listed here; the test source files are located under
@@ -180,7 +180,7 @@ required.
 
 ## 8. How to Build and Run
 
-Open a terminal in the project root directory, where `pom.xml` is
+Open a terminal in the project root directory, where pom.xml is
 located.
 
 ### One-command compilation and execution
@@ -199,9 +199,9 @@ located.
 
 This single command performs three operations:
 
-1.  `clean` -- removes previous build files.
-2.  `compile` -- compiles the Java source code.
-3.  `exec:java` -- executes the main application.
+1.  clean -- removes previous build files.
+2.  compile -- compiles the Java source code.
+3.  exec:java -- executes the main application.
 
 ### Run automated tests
 
@@ -235,29 +235,36 @@ This single command performs three operations:
 
 The application uses the following sample bond:
 
-  Parameter              Value
-  ---------------------- ------------
-  Bond ID                BOND001
-  Face Value             10000
-  Annual Coupon Rate     0.08
-  Market Yield           0.10
-  Issue Date             2026-01-01
-  Maturity Date          2028-01-01
-  Coupon Frequency       2
-  Day Count Convention   ACT/365
+ ### Bond Details
+
+| Parameter | Value |
+|:---|:---|
+| Bond ID | BOND001 |
+| Face Value | 10000 |
+| Annual Coupon Rate | 0.08 |
+| Market Yield | 0.10 |
+| Issue Date | 2026-01-01 |
+| Maturity Date | 2028-01-01 |
+| Coupon Frequency | 2 |
+| Day Count Convention | ACT/365 |
 
 ## 10. Output
 
-``` text
-========== BOND PRICING ENGINE ==========
-Bond ID: BOND001
-Face Value: 10000
-Coupon Rate: 0.08
-Market Yield: 0.10
-Day Count Convention: ACT/365
-Calculated Bond Price: 9645.409605901508803617832736394763
-========================================
-```
+
+### BOND PRICING ENGINE
+
+**Bond ID:** BOND001
+
+**Face Value:** 10000
+
+**Coupon Rate:** 0.08
+
+**Market Yield:** 0.10
+
+**Day Count Convention:** ACT/365
+
+**Calculated Bond Price:** 9645.409605901508803617832736394763
+
 
 ## 11. Testing and Invariant Verification
 
