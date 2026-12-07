@@ -112,7 +112,7 @@ Current limitations include simplified 30/360 calculations, no settlement-date a
 
 **AI tools used:**
 
-1. **ChatGPT (OpenAI):** Used to review implementation approaches, investigate selected debugging issues, discuss test scenarios, and prepare technical documentation.
+1. **ChatGPT (OpenAI):** Used to review implementation approaches, investigate selected debugging issues, discuss test scenarios.
 2. **Google Gemini:** Used to explore implementation approaches and understand technical concepts.
 
 **Flawed AI-generated logic and correction:** An initial pricing implementation did not correctly apply the selected day-count convention throughout cash-flow scheduling and discounting. This issue was identified during code review and corrected by implementing convention-aware scheduling and discounting. The updated implementation was checked using automated tests.
